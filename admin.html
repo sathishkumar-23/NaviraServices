@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Local browser-only workspace for drafting Navira Services content. Not a production admin system.">
+<meta name="theme-color" content="#13263f">
+<title>Admin workspace | Navira Services</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+<header><div class="container nav"><a class="brand" href="index.html"><span class="brandmark">N</span><span>NAVIRA<small>S E R V I C E S</small></span></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button><nav class="navlinks" id="navLinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="industries.html">Industries</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="blog.html">Insights</a><a href="contact.html">Contact</a></nav><a class="btn nav-cta" href="consultation.html">Free consultation ↗</a></div></header>
+<main>
+<section class="page-hero"><div class="container"><div class="crumb"><a href="index.html">Home</a> / Admin</div><div class="eyebrow">Website workspace</div><h1>Admin content workspace</h1><p>A local browser-only demo for drafting website content. It is not a secure production admin system and does not collect or store customer enquiries.</p></div></section>
+<section><div class="container admin-wrap">
+<div class="detail-box"><h2>Important security note</h2><p style="color:var(--muted);margin-bottom:0">This static website has no login server or database. Do not use this page for sensitive information. A production admin dashboard requires secure authentication, backend storage, permissions, backups and hosting.</p></div>
+<div class="admin-tabs">
+<button type="button" class="active" data-tab="services">Service content</button>
+<button type="button" data-tab="testimonials">Testimonials draft</button>
+<button type="button" data-tab="export">Export draft</button>
+</div>
+<div class="admin-panel" id="panel-services">
+<h3 style="color:var(--navy);margin-top:0">Service content checklist</h3>
+<p style="color:var(--muted)">Use the service pages as published content. Review each deliverable, price and scope before launch.</p>
+<ul>
+<li><a href="service-business-audit.html">Business Audit — open page</a></li>
+<li><a href="service-sales-audit.html">Sales Audit — open page</a></li>
+<li><a href="service-business-development-management.html">Business Development Management — open page</a></li>
+<li><a href="service-social-media-management.html">Social Media Management — open page</a></li>
+<li><a href="service-google-business-profile-management.html">Google Business Profile Management — open page</a></li>
+<li><a href="service-google-ads-management.html">Google Ads Management — open page</a></li>
+<li><a href="service-meta-ads-management.html">Meta Ads Management — open page</a></li>
+<li><a href="service-seo-online-visibility.html">SEO &amp; Online Visibility — open page</a></li>
+<li><a href="service-influencer-marketing-management.html">Influencer Marketing Management — open page</a></li>
+<li><a href="service-traditional-marketing-local-promotions.html">Traditional Marketing &amp; Local Promotions — open page</a></li>
+<li><a href="service-branding-promotional-activities.html">Branding &amp; Promotional Activities — open page</a></li>
+<li><a href="service-ecommerce-product-listing-management.html">E-commerce Product Listing &amp; Management — open page</a></li>
+</ul>
+</div>
+<div class="admin-panel" id="panel-testimonials" hidden>
+<h3 style="color:var(--navy);margin-top:0">Draft a client testimonial</h3>
+<div class="form-grid">
+<div class="field"><label for="reviewName">Client name</label><input id="reviewName" autocomplete="off"></div>
+<div class="field"><label for="reviewBusiness">Business</label><input id="reviewBusiness" autocomplete="off"></div>
+<div class="field full"><label for="reviewText">Approved testimonial text</label><textarea id="reviewText"></textarea></div>
+</div>
+<button class="btn" id="saveReview" type="button" style="margin-top:16px">Save draft in this browser</button>
+<p class="help" id="reviewStatus">Only saved in this browser's local storage. Not published online.</p>
+<div id="reviewList"></div>
+</div>
+<div class="admin-panel" id="panel-export" hidden>
+<h3 style="color:var(--navy);margin-top:0">Export local testimonial drafts</h3>
+<p style="color:var(--muted)">Download the draft reviews saved in this browser. These are not sent to the live website.</p>
+<button class="btn secondary" id="exportReviews" type="button">Download drafts JSON</button>
+</div>
+</div></section>
+</main>
+<footer><div class="container"><div class="footer-grid"><div><div class="footer-brand">NAVIRA SERVICES</div><p>Business audits, growth management, digital marketing and local promotional support to help businesses move forward with clarity.</p></div><div><h4>Explore</h4><a href="services.html">All services</a><a href="pricing.html">Packages & pricing</a><a href="about.html">About Navira</a><a href="portfolio.html">Portfolio</a></div><div><h4>Get in touch</h4><a href="consultation.html">Book a consultation</a><a href="faq.html">Frequently asked questions</a><a href="contact.html">Contact</a><a href="admin.html">Admin access</a></div></div><div class="copyright"><span>© <span class="year"></span> Navira Services. All rights reserved.</span><span>Prices are indicative and subject to written proposal and agreed scope.</span></div></div></footer>
+<a class="whatsapp" href="https://wa.me/919943540601?text=Hello%20Navira%20Services%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp us ↗</a>
+<script src="assets/site.js"></script>
+</body>
+</html>
