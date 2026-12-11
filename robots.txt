@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+# Replace YOUR-DOMAIN-HERE after choosing and connecting your domain.
+Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml
